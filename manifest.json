@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "versionCode": 10000,
-  "file": "pkg-41bbfdf5545db459.enc",
-  "sha256": "41bbfdf5545db4591b270e4177cfc0f466d450260548789910a41fa9ca2b6302",
+  "version": "1.1.0",
+  "versionCode": 11000,
+  "file": "pkg-6180e61a2cccae16.enc",
+  "sha256": "6180e61a2cccae16ab09c8857173746d793355067975a3700d805fbaee490a5c",
   "size": 90921,
-  "iv": "H0GdqY7qVLzRTdNq",
-  "key": "qDtNdyqy6zBrJqxLKPM8h09t0/qU6KkAKXqGEAVTXyU=",
-  "notes": "目的地中繼正式版：手機分享指定地圖傳到車機，盒子背景接收自動開導航",
-  "signature": "MEYCIQCmO4FWFuOtgV62rJRri5jv9ppDAy6cuyvNFrfuJpwzQwIhAIB4BsM69vWBR04YmDjWFEXT1I1kS8W5EJCpEKh4VK2I"
+  "iv": "ETnKYVXHhg8quZiF",
+  "key": "GjSfnxo82lpBPA2BLizt6cbzHVB3aV0eZwF2x6JPoVY=",
+  "notes": "爸爸/哥哥雙頻道各自獨立",
+  "signature": "MEYCIQD2PhDt6Wlzxh8qH3kSvBzMJ6/kZb6iooG1qsNukOM0PQIhAIp9izlwfhBvNAPk5u0uQJDmHPeI7uOSwibFX8HMpy0q"
 }
