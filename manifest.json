@@ -1,11 +1,11 @@
 {
-  "version": "1.2.3",
-  "versionCode": 12300,
-  "file": "pkg-49d20dbcc86822e7.enc",
-  "sha256": "49d20dbcc86822e7dd38a33050f1587981ffad15328a648efbc95cf1bb78d728",
-  "size": 90921,
-  "iv": "Xjzu3hjChTzwID8J",
-  "key": "6oOdiHPCeV5AmK4MCrNpmYIfUCg5oJ7GaWLbmDnZoSU=",
-  "notes": "拿掉本機名稱：設定只剩中繼網址與密鑰，目的地不再顯示來源。",
-  "signature": "MEUCIQCyhfYKjBMiHVpeDgE8OvqA1fqHxAKUenia+Yd43QAKHQIgKLcXwbmrd6k3SXhgq+YT/39/bPP+jL3LO75M8NIOJqo="
+  "version": "1.3.0",
+  "versionCode": 13000,
+  "file": "pkg-e65379cccf307c8e.enc",
+  "sha256": "e65379cccf307c8e42a55bbde10f60a58bde35d65a5ce55f6610142f2465c4f5",
+  "size": 95017,
+  "iv": "k9xOtcYWBr96uD/m",
+  "key": "ge7ooOHB+ZQsnwTdzJAwQAVazQu9CSSjwz/o4dqftVE=",
+  "notes": "接收改智慧間隔省額度：車機開機後前 3 分鐘每 3 秒快速檢查，之後改每 15 秒；收到新目的地後再快查 3 分鐘，方便連續傳。剛上車一樣快，長時間開著也不浪費中繼額度。",
+  "signature": "MEUCIHCVLz4JpLIyeq8GOX2vQw2DLx4fDW3B263pIuC9eQDLAiEAy8mPBWKncEne//t24sYoPXOuNkj0YRUz9e6Zl9y8IFs="
 }
