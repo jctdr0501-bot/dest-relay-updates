@@ -1,11 +1,11 @@
 {
-  "version": "1.2.2",
-  "versionCode": 12200,
-  "file": "pkg-325b612990f98ba9.enc",
-  "sha256": "325b612990f98ba9be80ad1a9e1f31be454a8854bb4f8b98a7f297da3eab61ed",
+  "version": "1.2.3",
+  "versionCode": 12300,
+  "file": "pkg-49d20dbcc86822e7.enc",
+  "sha256": "49d20dbcc86822e7dd38a33050f1587981ffad15328a648efbc95cf1bb78d728",
   "size": 90921,
-  "iv": "tVClZeoOfg3vozc/",
-  "key": "No8ueSdyXVrOmlIgfZgs5vI7a2wAsqRUzGvf1I4h6Fw=",
-  "notes": "新增更新日誌：設定頁可看目前版本與歷版更新重點；更新提示會顯示新版說明。",
-  "signature": "MEQCIHI1Bb3MDqnzDEE0rvOx0vfzZ9s4scdJU77DIXwJ2ipkAiAR7p4rXq7lZ1b3bNdIpStx45BjDq5Ht9kDkPnjKKpCPQ=="
+  "iv": "Xjzu3hjChTzwID8J",
+  "key": "6oOdiHPCeV5AmK4MCrNpmYIfUCg5oJ7GaWLbmDnZoSU=",
+  "notes": "拿掉本機名稱：設定只剩中繼網址與密鑰，目的地不再顯示來源。",
+  "signature": "MEUCIQCyhfYKjBMiHVpeDgE8OvqA1fqHxAKUenia+Yd43QAKHQIgKLcXwbmrd6k3SXhgq+YT/39/bPP+jL3LO75M8NIOJqo="
 }
