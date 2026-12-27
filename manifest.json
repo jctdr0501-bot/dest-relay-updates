@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "versionCode": 11000,
-  "file": "pkg-6180e61a2cccae16.enc",
-  "sha256": "6180e61a2cccae16ab09c8857173746d793355067975a3700d805fbaee490a5c",
+  "version": "1.2.0",
+  "versionCode": 12000,
+  "file": "pkg-2c2d88acdd062ced.enc",
+  "sha256": "2c2d88acdd062ced08bee71416b4fac60783f76dd417f96d60a1c1fed40a72fb",
   "size": 90921,
-  "iv": "ETnKYVXHhg8quZiF",
-  "key": "GjSfnxo82lpBPA2BLizt6cbzHVB3aV0eZwF2x6JPoVY=",
-  "notes": "爸爸/哥哥雙頻道各自獨立",
-  "signature": "MEYCIQD2PhDt6Wlzxh8qH3kSvBzMJ6/kZb6iooG1qsNukOM0PQIhAIp9izlwfhBvNAPk5u0uQJDmHPeI7uOSwibFX8HMpy0q"
+  "iv": "LKeObiy5FBkvwpsL",
+  "key": "BHhDq5Eli01ZO3QNhfrwoJUHh7nQGpGyuzMW+tjNC2M=",
+  "notes": "新增表哥頻道：爸爸／哥哥／表哥三頻道各自獨立",
+  "signature": "MEQCIGjk0iuAf+BIhq/WykQ4lYfINHD9iRFJCWaR8m7aZ34uAiAvfoI6mQ8NGX06xHbOUqhwH1grYeIdtZgottO30G4r4w=="
 }
