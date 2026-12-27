@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "versionCode": 12000,
-  "file": "pkg-2c2d88acdd062ced.enc",
-  "sha256": "2c2d88acdd062ced08bee71416b4fac60783f76dd417f96d60a1c1fed40a72fb",
+  "version": "1.2.2",
+  "versionCode": 12200,
+  "file": "pkg-325b612990f98ba9.enc",
+  "sha256": "325b612990f98ba9be80ad1a9e1f31be454a8854bb4f8b98a7f297da3eab61ed",
   "size": 90921,
-  "iv": "LKeObiy5FBkvwpsL",
-  "key": "BHhDq5Eli01ZO3QNhfrwoJUHh7nQGpGyuzMW+tjNC2M=",
-  "notes": "新增表哥頻道：爸爸／哥哥／表哥三頻道各自獨立",
-  "signature": "MEQCIGjk0iuAf+BIhq/WykQ4lYfINHD9iRFJCWaR8m7aZ34uAiAvfoI6mQ8NGX06xHbOUqhwH1grYeIdtZgottO30G4r4w=="
+  "iv": "tVClZeoOfg3vozc/",
+  "key": "No8ueSdyXVrOmlIgfZgs5vI7a2wAsqRUzGvf1I4h6Fw=",
+  "notes": "新增更新日誌：設定頁可看目前版本與歷版更新重點；更新提示會顯示新版說明。",
+  "signature": "MEQCIHI1Bb3MDqnzDEE0rvOx0vfzZ9s4scdJU77DIXwJ2ipkAiAR7p4rXq7lZ1b3bNdIpStx45BjDq5Ht9kDkPnjKKpCPQ=="
 }
