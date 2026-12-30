@@ -1,11 +1,11 @@
 {
-  "version": "1.3.2",
-  "versionCode": 13020,
-  "file": "pkg-36c5ad4c658e0c8f.enc",
-  "sha256": "36c5ad4c658e0c8f6cbd5c2439cfbb50c9937386140b648536cd61663546bdb7",
+  "version": "1.3.3",
+  "versionCode": 13030,
+  "file": "pkg-4567c1c7717a2926.enc",
+  "sha256": "4567c1c7717a2926ab5ca70308fbc370a5b0eb68185f69844fd7cc54193eb216",
   "size": 99113,
-  "iv": "ng0iVhgU13YwEb6M",
-  "key": "frrh5hQAgu6hN1Ec3YThr/NqTJgXjh91My7e1h8v6EQ=",
-  "notes": "修導航王路徑規劃失敗：地址郵號與重複店名先清洗再送導航王。",
-  "signature": "MEUCIC+GjgLMCnd2Fj2Rr77LFkQRqIZURUxoUEdG2JEN67F2AiEAyJ9/T8jNe45IXlsqGO2Fit9y7GgnddeuaZYnRzafnC4="
+  "iv": "MMHQwG5cuxxz99PQ",
+  "key": "Y7yK75S40uxQRar+VdSyZaL3akHdnlk357qop7WeKEk=",
+  "notes": "修導航王盒子規劃失敗：有座標改用座標直接規劃；無座標地址去里鄰郵號與重複店名。",
+  "signature": "MEUCIHm4CFCXWhtbZs6M2u+TSyf6GIii0xV/ooso9Uf019lCAiEA/j51MynGEoRWeN+hIYN9Zye3VolUBGpPAVkv7Qbjwgc="
 }
