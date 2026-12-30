@@ -1,11 +1,11 @@
 {
-  "version": "1.3.1",
-  "versionCode": 13010,
-  "file": "pkg-9414ea5a097bc05b.enc",
-  "sha256": "9414ea5a097bc05b89f7f25b16ac22baf66b4bbd77418992f902dfe9f10223fc",
-  "size": 95017,
-  "iv": "joF5KJM6eQPEREWd",
-  "key": "T3TuloeP81wo8wOXrAjJ6pi2ff3gP1OHSPQUVM4DqUw=",
-  "notes": "主畫面文字修正：地圖按鈕點了直接開啟，不是設定預設。",
-  "signature": "MEUCIQDyPNJha9eCgk6ZNxPYyGJXWaGh2M6CuHjoNAvoDnInFwIgWIKJJj8gv8XpAxzpHQQVQwyiLlncnbtIgZ/GIJluDGQ="
+  "version": "1.3.2",
+  "versionCode": 13020,
+  "file": "pkg-36c5ad4c658e0c8f.enc",
+  "sha256": "36c5ad4c658e0c8f6cbd5c2439cfbb50c9937386140b648536cd61663546bdb7",
+  "size": 99113,
+  "iv": "ng0iVhgU13YwEb6M",
+  "key": "frrh5hQAgu6hN1Ec3YThr/NqTJgXjh91My7e1h8v6EQ=",
+  "notes": "修導航王路徑規劃失敗：地址郵號與重複店名先清洗再送導航王。",
+  "signature": "MEUCIC+GjgLMCnd2Fj2Rr77LFkQRqIZURUxoUEdG2JEN67F2AiEAyJ9/T8jNe45IXlsqGO2Fit9y7GgnddeuaZYnRzafnC4="
 }
