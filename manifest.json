@@ -1,11 +1,11 @@
 {
-  "version": "1.3.3",
-  "versionCode": 13030,
-  "file": "pkg-4567c1c7717a2926.enc",
-  "sha256": "4567c1c7717a2926ab5ca70308fbc370a5b0eb68185f69844fd7cc54193eb216",
+  "version": "1.3.4",
+  "versionCode": 13040,
+  "file": "pkg-4dc5013ba4b6cad6.enc",
+  "sha256": "4dc5013ba4b6cad635d44c946655c0d7b1ffae30b40d8ec721c39961e574077a",
   "size": 99113,
-  "iv": "MMHQwG5cuxxz99PQ",
-  "key": "Y7yK75S40uxQRar+VdSyZaL3akHdnlk357qop7WeKEk=",
-  "notes": "修導航王盒子規劃失敗：有座標改用座標直接規劃；無座標地址去里鄰郵號與重複店名。",
-  "signature": "MEUCIHm4CFCXWhtbZs6M2u+TSyf6GIii0xV/ooso9Uf019lCAiEA/j51MynGEoRWeN+hIYN9Zye3VolUBGpPAVkv7Qbjwgc="
+  "iv": "H2Ok30/F/lRKSCw6",
+  "key": "al9KYqMgCK3sF0FYNVb0PmLMYHvpILs0UinWG9v+Y3s=",
+  "notes": "修盒子同時裝導航王全3D Pro與5i時開錯版：優先指定全3D Pro開啟規劃，不再被5i搶走停在首頁。",
+  "signature": "MEQCIFt9Gkg9Jwzm13KM0UXKxkAULmHZ/XduXSd1M4Mg1E1bAiAZsUlzKT6EFjMZz3RpWbycOd5YGH8spd/Hhf/K90kSTw=="
 }
